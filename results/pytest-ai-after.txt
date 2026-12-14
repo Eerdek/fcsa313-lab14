@@ -1,0 +1,29 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14
+configfile: pyproject.toml
+collecting ... collected 20 items
+
+tests_ai/test_validators.py::test_email_valid_accepted[bold.b@example.edu] PASSED [  5%]
+tests_ai/test_validators.py::test_email_valid_accepted[a@b.co] PASSED    [ 10%]
+tests_ai/test_validators.py::test_email_valid_accepted[user.name@sub.domain.org] PASSED [ 15%]
+tests_ai/test_validators.py::test_email_no_at_rejected PASSED            [ 20%]
+tests_ai/test_validators.py::test_email_two_at_rejected PASSED           [ 25%]
+tests_ai/test_validators.py::test_email_no_dot_after_at_rejected PASSED  [ 30%]
+tests_ai/test_validators.py::test_email_empty_local_rejected PASSED      [ 35%]
+tests_ai/test_validators.py::test_email_testcom_rejected PASSED          [ 40%]
+tests_ai/test_validators.py::test_email_empty_domain_label_decision_accept PASSED [ 45%]
+tests_ai/test_validators.py::test_email_testcom_uppercase_decision_accept PASSED [ 50%]
+tests_ai/test_validators.py::test_password_weak[] PASSED                 [ 55%]
+tests_ai/test_validators.py::test_password_weak[a1] PASSED               [ 60%]
+tests_ai/test_validators.py::test_password_weak[short1a] PASSED          [ 65%]
+tests_ai/test_validators.py::test_password_medium_only_letters PASSED    [ 70%]
+tests_ai/test_validators.py::test_password_medium_only_digits PASSED     [ 75%]
+tests_ai/test_validators.py::test_password_strong[abcd1234] PASSED       [ 80%]
+tests_ai/test_validators.py::test_password_strong[Password1] PASSED      [ 85%]
+tests_ai/test_validators.py::test_password_strong[a1b2c3d4] PASSED       [ 90%]
+tests_ai/test_validators.py::test_password_boundary_len8_medium PASSED   [ 95%]
+tests_ai/test_validators.py::test_password_boundary_len7_weak PASSED     [100%]
+
+============================= 20 passed in 0.05s ==============================
