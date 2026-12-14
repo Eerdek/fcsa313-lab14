@@ -1,0 +1,9 @@
+name,email,age,country,role
+Bold Bat,bold.bat@example.com,28,Mongolia,admin
+Saraa Dorj,saraa.dorj@example.com,34,Mongolia,user
+Temka Enkh,temka.enkh.example.net,22,Japan,user
+Nara Gan,bold.bat@example.com,41,Korea,manager
+Oyuka Sodnom,oyuka.sodnom@example.com,200,Mongolia,user
+Jack Smith,jack.smith@example.com,,USA,admin
+,mary.johnson@example.net,38,UK,user
+Chen Wei,chen.wei@@example.org,-5,China,user
