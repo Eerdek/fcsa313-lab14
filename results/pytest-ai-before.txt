@@ -1,0 +1,58 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14
+configfile: pyproject.toml
+collecting ... collected 20 items
+
+tests_ai/test_validators.py::test_email_valid_accepted[bold.b@example.edu] PASSED [  5%]
+tests_ai/test_validators.py::test_email_valid_accepted[a@b.co] PASSED    [ 10%]
+tests_ai/test_validators.py::test_email_valid_accepted[user.name@sub.domain.org] PASSED [ 15%]
+tests_ai/test_validators.py::test_email_no_at_rejected PASSED            [ 20%]
+tests_ai/test_validators.py::test_email_two_at_rejected FAILED           [ 25%]
+tests_ai/test_validators.py::test_email_no_dot_after_at_rejected FAILED  [ 30%]
+tests_ai/test_validators.py::test_email_empty_local_rejected FAILED      [ 35%]
+tests_ai/test_validators.py::test_email_testcom_rejected PASSED          [ 40%]
+tests_ai/test_validators.py::test_email_empty_domain_label_decision_accept PASSED [ 45%]
+tests_ai/test_validators.py::test_email_testcom_uppercase_decision_accept PASSED [ 50%]
+tests_ai/test_validators.py::test_password_weak[] PASSED                 [ 55%]
+tests_ai/test_validators.py::test_password_weak[a1] PASSED               [ 60%]
+tests_ai/test_validators.py::test_password_weak[short1a] PASSED          [ 65%]
+tests_ai/test_validators.py::test_password_medium_only_letters PASSED    [ 70%]
+tests_ai/test_validators.py::test_password_medium_only_digits PASSED     [ 75%]
+tests_ai/test_validators.py::test_password_strong[abcd1234] PASSED       [ 80%]
+tests_ai/test_validators.py::test_password_strong[Password1] PASSED      [ 85%]
+tests_ai/test_validators.py::test_password_strong[a1b2c3d4] PASSED       [ 90%]
+tests_ai/test_validators.py::test_password_boundary_len8_medium PASSED   [ 95%]
+tests_ai/test_validators.py::test_password_boundary_len7_weak PASSED     [100%]
+
+================================== FAILURES ===================================
+_________________________ test_email_two_at_rejected __________________________
+
+    def test_email_two_at_rejected():         # дүрэм 1 (@ олон) — КОД ЗӨРНӨ
+>       assert is_valid_email("a@@b.co") is False
+E       AssertionError: assert True is False
+E        +  where True = is_valid_email('a@@b.co')
+
+tests_ai\test_validators.py:31: AssertionError
+_____________________ test_email_no_dot_after_at_rejected _____________________
+
+    def test_email_no_dot_after_at_rejected():  # дүрэм 2 — КОД ЗӨРНӨ
+>       assert is_valid_email("bold@examplecom") is False
+E       AssertionError: assert True is False
+E        +  where True = is_valid_email('bold@examplecom')
+
+tests_ai\test_validators.py:35: AssertionError
+_______________________ test_email_empty_local_rejected _______________________
+
+    def test_email_empty_local_rejected():    # дүрэм 3 — КОД ЗӨРНӨ
+>       assert is_valid_email("@example.edu") is False
+E       AssertionError: assert True is False
+E        +  where True = is_valid_email('@example.edu')
+
+tests_ai\test_validators.py:39: AssertionError
+=========================== short test summary info ===========================
+FAILED tests_ai/test_validators.py::test_email_two_at_rejected - AssertionErr...
+FAILED tests_ai/test_validators.py::test_email_no_dot_after_at_rejected - Ass...
+FAILED tests_ai/test_validators.py::test_email_empty_local_rejected - Asserti...
+======================== 3 failed, 17 passed in 0.13s =========================

@@ -1,0 +1,16 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14
+configfile: pyproject.toml
+collecting ... collected 7 items
+
+tests_ai_code_only/test_validators_codeonly.py::test_has_at_is_valid PASSED [ 14%]
+tests_ai_code_only/test_validators_codeonly.py::test_two_at_is_valid_per_code PASSED [ 28%]
+tests_ai_code_only/test_validators_codeonly.py::test_empty_local_is_valid_per_code PASSED [ 42%]
+tests_ai_code_only/test_validators_codeonly.py::test_testcom_rejected PASSED [ 57%]
+tests_ai_code_only/test_validators_codeonly.py::test_password_weak PASSED [ 71%]
+tests_ai_code_only/test_validators_codeonly.py::test_password_strong PASSED [ 85%]
+tests_ai_code_only/test_validators_codeonly.py::test_password_medium PASSED [100%]
+
+============================== 7 passed in 0.03s ==============================
