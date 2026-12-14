@@ -1,0 +1,51 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\THE_FEDzUP\hicheel\Программ хангамжийн чанарын баталгаа ба туршилт\lab14
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 41 items
+
+tests_ai/test_validators.py::test_email_valid_accepted[bold.b@example.edu] PASSED [  2%]
+tests_ai/test_validators.py::test_email_valid_accepted[a@b.co] PASSED    [  4%]
+tests_ai/test_validators.py::test_email_valid_accepted[user.name@sub.domain.org] PASSED [  7%]
+tests_ai/test_validators.py::test_email_no_at_rejected PASSED            [  9%]
+tests_ai/test_validators.py::test_email_two_at_rejected PASSED           [ 12%]
+tests_ai/test_validators.py::test_email_no_dot_after_at_rejected PASSED  [ 14%]
+tests_ai/test_validators.py::test_email_empty_local_rejected PASSED      [ 17%]
+tests_ai/test_validators.py::test_email_testcom_rejected PASSED          [ 19%]
+tests_ai/test_validators.py::test_email_empty_domain_label_decision_accept PASSED [ 21%]
+tests_ai/test_validators.py::test_email_testcom_uppercase_decision_accept PASSED [ 24%]
+tests_ai/test_validators.py::test_password_weak[] PASSED                 [ 26%]
+tests_ai/test_validators.py::test_password_weak[a1] PASSED               [ 29%]
+tests_ai/test_validators.py::test_password_weak[short1a] PASSED          [ 31%]
+tests_ai/test_validators.py::test_password_medium_only_letters PASSED    [ 34%]
+tests_ai/test_validators.py::test_password_medium_only_digits PASSED     [ 36%]
+tests_ai/test_validators.py::test_password_strong[abcd1234] PASSED       [ 39%]
+tests_ai/test_validators.py::test_password_strong[Password1] PASSED      [ 41%]
+tests_ai/test_validators.py::test_password_strong[a1b2c3d4] PASSED       [ 43%]
+tests_ai/test_validators.py::test_password_boundary_len8_medium PASSED   [ 46%]
+tests_ai/test_validators.py::test_password_boundary_len7_weak PASSED     [ 48%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 51%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 53%]
+test_check_staff.py::test_u2_same_id_different_person_is_found PASSED    [ 56%]
+test_check_staff.py::test_u2_same_id_same_person_is_clean PASSED         [ 58%]
+test_check_staff.py::test_completeness_empty_required_is_found PASSED    [ 60%]
+test_check_staff.py::test_completeness_placeholder_in_optional_is_found PASSED [ 63%]
+test_check_staff.py::test_completeness_clean_row_not_flagged PASSED      [ 65%]
+test_check_staff.py::test_completeness_empty_optional_is_ok PASSED       [ 68%]
+test_check_staff.py::test_validity_bad_email_is_found PASSED             [ 70%]
+test_check_staff.py::test_validity_future_hire_date_is_found PASSED      [ 73%]
+test_check_staff.py::test_validity_clean_row_not_flagged PASSED          [ 75%]
+test_check_staff.py::test_consistency_education_out_of_list_is_found PASSED [ 78%]
+test_check_staff.py::test_consistency_latin_lookalike_in_name_is_found PASSED [ 80%]
+test_check_staff.py::test_consistency_clean_row_not_flagged PASSED       [ 82%]
+test_check_staff.py::test_accuracy_unknown_unit_is_found PASSED          [ 85%]
+test_check_staff.py::test_accuracy_unit_name_mismatch_is_found PASSED    [ 87%]
+test_check_staff.py::test_accuracy_clean_row_not_flagged PASSED          [ 90%]
+test_check_staff.py::test_timeliness_stale_is_found PASSED               [ 92%]
+test_check_staff.py::test_timeliness_boundary_2024_09_01_is_clean PASSED [ 95%]
+test_check_staff.py::test_timeliness_boundary_day_before_is_stale PASSED [ 97%]
+test_check_staff.py::test_k_anonymity_unique_combo_flagged PASSED        [100%]
+
+============================= 41 passed in 0.08s ==============================
