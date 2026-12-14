@@ -14,5 +14,17 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
   await page.locator('#loginBtn').click();
 });
 
-// TODO Ажил 3: AI-ийн санал болгосон (self-healing) локатортой тест
-// TODO Ажил 3: getByRole('button', { name: 'Нэвтрэх' }) семантик локатортой тест
+// Ажил 3: AI-ийн санал болгосон self-healing локатор (demo-v2 дээр #loginBtn алга).
+// AI санал: шинэ DOM-д товч нь class="btn btn-primary", form class="auth-form",
+// type="submit" хэвээр. Хамгийн тогтвортой нь семантик үүрэг боловч "засвар" болгож
+// бүтцэд суурилсан CSS локатор санал болгов: form.auth-form button[type="submit"].
+test('self-healing локатор — demo-v2', async ({ page }) => {
+  await page.goto(pageUrl('demo-v2.html'));
+  await page.locator('form.auth-form button[type="submit"]').click();
+});
+
+// Ажил 3: семантик локатор — v1, v2 хоёуланд нь ижил ажиллана (DEMO-гоор солино).
+test(`семантик локатор (getByRole) — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.getByRole('button', { name: 'Нэвтрэх' }).click();
+});
